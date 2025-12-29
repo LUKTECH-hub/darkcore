@@ -1,0 +1,59 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# WhatsApp / Baileys Sessions
+# =========================
+session/
+sessions/
+auth_info/
+creds.json
+
+# Pair site session folder
+pair/session/
+
+# =========================
+# Temporary / Cache
+# =========================
+tmp/
+temp/
+.cache/
+.pnpm-store/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Build / Deploy
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Render / Panel
+# =========================
+.render/
